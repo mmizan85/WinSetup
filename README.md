@@ -24,8 +24,8 @@
 Setting up your PC with WinSetup is incredibly easy:
 
 1.  **Download** the repository to your local machine.
-2.  Locate the `start.bat` file.
-3.  **Right-click** on `start.bat` and select **"Run as Administrator"**.
+2.  Locate the `WinSetup.exe` file.
+3.  **Right-click** on `WinSetup.exe` and select **"Run as Administrator"**.
 4.  The **WinSetup** GUI will appear.
 5.  Select a **Category**, check the apps you want, and hit **INSTALL SELECTED**.
 
@@ -83,4 +83,5 @@ What's next?
  * Screenshots: Open your tool, take a screenshot, and upload it to your GitHub repository. Then update the README.md with the image link.
  * License: You can add a file named LICENSE (usually MIT) to make it more professional.
 Would you like me to help you with a LICENSE file or any other documentation?
+
 
